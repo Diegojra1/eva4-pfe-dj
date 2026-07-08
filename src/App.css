@@ -1,0 +1,32 @@
+/* src/App.css */
+
+/* Mejoramos el aspecto de todos los campos de texto y selectores */
+input[type="text"],
+input[type="email"],
+select {
+  padding: 8px 12px;
+  border-radius: 6px;
+  border: 1px solid #444;
+  background-color: #2a2a35;
+  color: #f3f4f6;
+  outline: none;
+  font-family: inherit;
+}
+
+input:focus,
+select:focus {
+  border-color: #007bff;
+  box-shadow: 0 0 0 2px rgba(0, 123, 255, 0.25);
+}
+
+/* Le damos un efecto suave a los botones cuando pasas el mouse por encima */
+button {
+  transition: all 0.2s ease-in-out;
+  border: none;
+  border-radius: 4px;
+}
+
+button:hover {
+  filter: brightness(1.1);
+  transform: translateY(-1px);
+}
